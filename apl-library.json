@@ -1,0 +1,20 @@
+{
+  "name": "atlassian_doc_builder",
+  "package": "atlassian-doc-builder",
+  "version": "1.0.0",
+  "title": "مكتبة atlassian_doc_builder للغة APL",
+  "description": "مكتبة atlassian_doc_builder للغة APL. كلمات عربية للغة APL تلف حزمة atlassian_doc_builder.",
+  "entry": "atlassian_doc_builder_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "atlassian-doc-builder"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "atlassian_doc_builder"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-atlassian_doc_builder"
+}
