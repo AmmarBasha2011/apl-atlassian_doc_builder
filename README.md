@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة atlassian_doc_builder للغة APL
 
 مكتبة atlassian_doc_builder للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `atlassian_doc_builder`.
